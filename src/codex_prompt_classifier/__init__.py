@@ -1,2 +1,3 @@
-def main() -> None:
-    print("Hello from codex-prompt-classifier!")
+from .codex_prompt_classifier import main
+
+__all__ = ["main"]
